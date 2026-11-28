@@ -1,4 +1,5 @@
-def add(a, b):
+def sum_two(a, b):
+    """Add two numbers."""
     return a + b
 
 
