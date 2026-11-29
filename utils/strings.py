@@ -1,4 +1,3 @@
-import os
 import re
 
 
@@ -8,5 +7,5 @@ def slugify(text):
 
 
 def strip_tags(html):
-    """Remove HTML tags from text we recieve from the editor."""
+    """Remove HTML tags from text we receive from the editor."""
     return re.sub(r"<[^>]+>", "", html)
